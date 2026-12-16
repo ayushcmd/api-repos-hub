@@ -13,6 +13,7 @@
 | [jakevdp/PythonDataScienceHandbook](https://github.com/jakevdp/PythonDataScienceHandbook) | Free data science handbook | 42k+ | None |
 | [apache/superset](https://github.com/apache/superset) | Open source data visualization platform | 62k+ | None |
 | [metabase/metabase](https://github.com/metabase/metabase) | Open source analytics & BI tool | 38k+ | None |
+| [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) | Bilingual clinical encyclopedia, WHO Asia-Pacific health calculators, read-only JSON APIs & zero-auth MCP | 2 | None |
 
 ---
 
